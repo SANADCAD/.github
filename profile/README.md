@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/SANADCAD/SANADCAD/main/assets/sanadcad_icon.png" alt="SANAD CAD Logo" width="130" />
+  <img src="https://raw.githubusercontent.com/SANADCAD/.github/main/profile/sanadcad_icon.png" alt="SANAD CAD Logo" width="130" />
 </p>
 
 <h1 align="center">SANAD CAD · سند كاد</h1>
