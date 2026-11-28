@@ -23,4 +23,4 @@
 ### Community & Contact
 - **Discussions:** [SANADCAD Discussions](https://github.com/SANADCAD/SANADCAD/discussions)
 - **Good First Issues:** [Contribute to SANAD CAD](https://github.com/SANADCAD/SANADCAD/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-- **Contact Email:** `waelll_ra@hotmail.com`
+- **Contact Email:** `sanadcad@gmail.com`
